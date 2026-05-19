@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Velocity Motors | Home</title>
+    
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+    <!-- AOS Animation CSS -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <!-- Animate.css -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+
+    <style>
+        /* Internal CSS for layout and custom styles */
+        body {
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh; /* Requirement: Keeps footer at bottom */
+        }
+
+        /* Navbar Hover Effect */
+        .nav-link {
+            position: relative;
+            transition: color 0.3s;
+        }
+        .nav-link::after {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 2px;
+            bottom: 0;
+            left: 0;
+            background-color: #dc3545; /* Red for cars */
+            transition: width 0.3s;
+        }
+        .nav-link:hover::after {
+            width: 100%;
+        }
+
+        /* Carousel Image Styling */
+        .carousel-item img {
+            height: 60vh;
+            object-fit: cover;
+            filter: brightness(0.6);
+        }
+        .carousel-caption {
+            bottom: 30%;
+        }
+        .hero-title {
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.8);
+        }
+
+        /* Footer Styling */
+        footer {
+            margin-top: auto; /* Pushes footer down */
+            background-color: #212529;
+            color: white;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top shadow">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="index.html">
+                <i class="bi bi-car-front-fill text-danger"></i> Velocity Motors
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="products.html">Inventory</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="about.html">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contact.html">Contact</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Alert Component -->
+        <div class="container mt-4">
+            <div class="alert alert-danger alert-dismissible fade show animate__animated animate__bounceInDown" role="alert">
+                <strong>Summer Sales Event!</strong> Get 0% APR financing on all 2023 Sports Models.
+                <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+            </div>
+        </div>
+
+        <!-- Carousel Component -->
+        <div id="heroCarousel" class="carousel slide mt-2" data-bs-ride="carousel">
+            <div class="carousel-indicators">
+                <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="0" class="active"></button>
+                <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="1"></button>
+                <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="2"></button>
+            </div>
+            <div class="carousel-inner">
+                <div class="carousel-item active">
+                    <img src="https://images.cars.com/cldstatic/wp-content/uploads/cadillac-vistiq-sport-2026-04-exterior-front-angle.jpg" class="d-block w-100" alt="Sports Car">
+                    <div class="carousel-caption d-none d-md-block">
+                        <h2 class="hero-title">Pure Adrenaline</h2>
+                        <p class="hero-title">Experience the thrill of our high-performance sports collection.</p>
+                        <a href="products.html" class="btn btn-danger btn-lg">View Inventory</a>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <img src="https://www.menwithkids.com/wp-content/uploads/2022/06/family-summer-forest-by-open-trunk-scaled-e1656093348298.jpg" class="d-block w-100" alt="Luxury SUV">
+                    <div class="carousel-caption d-none d-md-block">
+                        <h2 class="hero-title">Family Luxury</h2>
+                        <p class="hero-title">Spacious, safe, and sophisticated SUVs for the whole family.</p>
+                        <a href="products.html" class="btn btn-danger btn-lg">Explore SUVs</a>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <img src="https://th.bing.com/th/id/R.704bf7449aac38847bc2f9c9813b0e66?rik=QQW5BITq8guiew&riu=http%3a%2f%2fblog.raychevrolet.com%2fwp-content%2fuploads%2f2021%2f06%2fRay-Chevy-Why-You-Should-Go-Electric.png&ehk=YDTa6prVYNL5M28Ikjvbvu5fkqcTQCUvVx27t55TyKA%3d&risl=&pid=ImgRaw&r=0" class="d-block w-100" alt="Electric Car">
+                    <div class="carousel-caption d-none d-md-block">
+                        <h2 class="hero-title">Go Electric</h2>
+                        <p class="hero-title">The future of driving is silent, clean, and fast.</p>
+                        <a href="products.html" class="btn btn-danger btn-lg">See EVs</a>
+                    </div>
+                </div>
+            </div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#heroCarousel" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#heroCarousel" data-bs-slide="next">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            </button>
+        </div>
+
+        <!-- Features Section -->
+        <div class="container my-5 text-center" data-aos="fade-up">
+            <h2 class="fw-bold mb-4">Why Velocity Motors?</h2>
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="p-4 border rounded bg-light h-100 shadow-sm">
+                        <i class="bi bi-patch-check-fill fs-1 text-danger mb-3"></i>
+                        <h4>Certified Pre-Owned</h4>
+                        <p>Every vehicle passes a 150-point inspection.</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="p-4 border rounded bg-light h-100 shadow-sm">
+                        <i class="bi bi-cash-coin fs-1 text-danger mb-3"></i>
+                        <h4>Easy Financing</h4>
+                        <p>Competitive rates for all credit scores.</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="p-4 border rounded bg-light h-100 shadow-sm">
+                        <i class="bi bi-tools fs-1 text-danger mb-3"></i>
+                        <h4>Lifetime Service</h4>
+                        <p>Free oil changes for the life of your vehicle.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="py-4 text-center">
+        <div class="container">
+            <p class="mb-0">&copy; 2023 Velocity Motors. Drive your dream.</p>
+            <div class="mt-2">
+                <a href="#" class="text-white me-3"><i class="bi bi-facebook"></i></a>
+                <a href="#" class="text-white me-3"><i class="bi bi-twitter"></i></a>
+                <a href="#" class="text-white"><i class="bi bi-instagram"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS & AOS Script -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init();
+    </script>
+</body>
+</html>

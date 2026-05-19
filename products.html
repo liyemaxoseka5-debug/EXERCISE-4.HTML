@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Velocity Motors | Inventory</title>
+    
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+    <!-- AOS Animation CSS -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+    <style>
+        body {
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+        }
+        
+        /* Navbar & Footer Consistency */
+        .nav-link::after {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 2px;
+            bottom: 0;
+            left: 0;
+            background-color: #dc3545;
+            transition: width 0.3s;
+        }
+        .nav-link:hover::after, .nav-link.active::after {
+            width: 100%;
+        }
+        footer {
+            margin-top: auto;
+            background-color: #212529;
+            color: white;
+        }
+
+        /* Car Card Styling */
+        .card {
+            transition: transform 0.3s, box-shadow 0.3s;
+            border: none;
+            border-radius: 10px;
+        }
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+        }
+        .card-img-top {
+            height: 200px;
+            object-fit: cover;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top shadow">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="index.html">
+                <i class="bi bi-car-front-fill text-danger"></i> Velocity Motors
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="products.html">Inventory</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="container my-5">
+        <div class="text-center mb-5" data-aos="fade-down">
+            <h1 class="fw-bold">Current Inventory</h1>
+            <p class="text-muted">Find your perfect ride today.</p>
+        </div>
+
+        <!-- Product Grid (Row/Col) -->
+        <div class="row g-4">
+            <!-- Car 1 -->
+            <div class="col-sm-6 col-lg-3" data-aos="fade-up" data-aos-delay="100">
+                <div class="card h-100 shadow-sm">
+                    <img src="https://media.whichcar.com.au/uploads/2025/07/GWM-Haval-H6-1-1920x1080.jpeg" class="card-img-top" alt="Sports Car">
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title">HAVAL H7</h5>
+                        <p class="card-text text-muted">V8 Engine, 0-60 in 3.2s.</p>
+                        <p class="card-text fw-bold fs-5 mt-auto">R459,999</p>
+                        <button class="btn btn-outline-danger w-100">Test Drive</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Car 2 -->
+            <div class="col-sm-6 col-lg-3" data-aos="fade-up" data-aos-delay="200">
+                <div class="card h-100 shadow-sm">
+                    <img src="https://www.livemint.com/lm-img/img/2023/05/25/1600x900/i5_bmw_1684989980174_1684989988457.jpg" class="card-img-top" alt="SUV">
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title">BMW 5 SERIES </h5>
+                        <p class="card-text text-muted">7-Seater, AWD, Leather.</p>
+                        <p class="card-text fw-bold fs-5 mt-auto">R199,999</p>
+                        <button class="btn btn-outline-danger w-100">Test Drive</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Car 3 -->
+            <div class="col-sm-6 col-lg-3" data-aos="fade-up" data-aos-delay="300">
+                <div class="card h-100 shadow-sm">
+                    <img src="https://www.mercedes-benz.ca/content/dam/mb-nafta/us/global-header/OW-GLOBALNAV-VEHICLEDROPDOWN-SUV-GLE-COUPE@1.5x.jpg" class="card-img-top" alt="Sedan">
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title">MERCEDES BENZ C-Class</h5>
+                        <p class="card-text text-muted">Hybrid, Sunroof, Premium Audio.</p>
+                        <p class="card-text fw-bold fs-5 mt-auto">R369,999</p>
+                        <button class="btn btn-outline-danger w-100">Test Drive</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Car 4 -->
+            <div class="col-sm-6 col-lg-3" data-aos="fade-up" data-aos-delay="400">
+                <div class="card h-100 shadow-sm">
+                    <img src="https://image.blob.ix.co.za/Used/8759126/1/2025-Grey-OMODA-C5-15T-Style-X-8759126-1-1280x960.jpeg" class="card-img-top" alt="Truck">
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title">OMODA C5 1.5T STYLE X</h5>
+                        <p class="card-text text-muted">Diesel, Towing Package.</p>
+                        <p class="card-text fw-bold fs-5 mt-auto">R350,000</p>
+                        <button class="btn btn-outline-danger w-100">Test Drive</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Car 5 -->
+            <div class="col-sm-6 col-lg-3" data-aos="fade-up" data-aos-delay="100">
+                <div class="card h-100 shadow-sm">
+                    <img src="https://image.blob.ix.co.za/Used/8722336/4/2025-GLACIERWHITEMETALLIC-Audi-Q3-Sportback-40-TFSI-FSI-quattro-S-Tronic-S-Line-8722336-4-1280x854.jpg" class="card-img-top" alt="Convertible">
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title">AUDI Q3 SPORTBACK</h5>
+                        <p class="card-text text-muted">Soft top, Turbocharged.</p>
+                        <p class="card-text fw-bold fs-5 mt-auto">R859,995</p>
+                        <button class="btn btn-outline-danger w-100">Test Drive</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Car 6 -->
+            <div class="col-sm-6 col-lg-3" data-aos="fade-up" data-aos-delay="200">
+                <div class="card h-100 shadow-sm">
+                    <img src="https://prestigeluxuryrentals.com/wp-content/uploads/2023/12/land-rover-prestige.jpeg" class="card-img-top" alt="EV">
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title">BEST SUV 2024</h5>
+                        <p class="card-text text-muted">300 Mile Range, Autopilot.</p>
+                        <p class="card-text fw-bold fs-5 mt-auto">R259,999</p>
+                        <button class="btn btn-outline-danger w-100">Test Drive</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Car 7 -->
+            <div class="col-sm-6 col-lg-3" data-aos="fade-up" data-aos-delay="300">
+                <div class="card h-100 shadow-sm">
+                    <img src="https://autos.yahoo.com.tw/p/r/w880/car-trim/October2023/d06063b702397b4ec86bc40d8e6471cc.jpeg" class="card-img-top" alt="Hatchback">
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title">CITY ZINGER</h5>
+                        <p class="card-text text-muted">Fuel efficient, compact.</p>
+                        <p class="card-text fw-bold fs-5 mt-auto">R299,999</p>
+                        <button class="btn btn-outline-danger w-100">Test Drive</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Car 8 -->
+            <div class="col-sm-6 col-lg-3" data-aos="fade-up" data-aos-delay="400">
+                <div class="card h-100 shadow-sm">
+                    <img src="https://images.carexpert.com.au/resize/3000/-/app/uploads/2023/03/Jetour-X70-5.jpeg" class="card-img-top" alt="Luxury">
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title">JETOUR X70</h5>
+                        <p class="card-text text-muted">Chauffeur service available.</p>
+                        <p class="card-text fw-bold fs-5 mt-auto">R399 900</p>
+                        <button class="btn btn-outline-danger w-100">Test Drive</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="py-4 text-center">
+        <div class="container">
+            <p class="mb-0">&copy; 2023 Velocity Motors. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS & AOS Script -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init();
+    </script>
+</body>
+</html>
